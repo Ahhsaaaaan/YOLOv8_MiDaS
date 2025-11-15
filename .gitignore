@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Model weights
+*.pt
+
+# Test media (optional)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+
+# OS / Editor files
+.DS_Store
+.vscode/
