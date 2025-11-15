@@ -25,6 +25,19 @@ source .venv/bin/activate
 ``
 pip install ultralytics opencv-python torch torchvision timm numpy
 ``
+
+---
+## **Script Overview & Usage**
+
+| File Name                | Mode     | Description                                      |
+|--------------------------|----------|--------------------------------------------------|
+| yolov8_test.py           | Image    | Runs YOLOv8 object detection on a single image.  |
+| yolov8_webcam.py         | Webcam   | Real-time YOLOv8 object detection via webcam.    |
+| midas_test.py            | Image    | Runs MiDaS depth estimation on a single image.   |
+| midas_webcam.py          | Webcam   | Real-time MiDaS depth estimation via webcam.     |
+| yolov8_midas.py          | Image    | Combined YOLOv8 + MiDaS on a single image.       |
+| yolov8_midas_webcam.py   | Webcam   | Combined YOLOv8 + MiDaS real-time pipeline.      |
+
 # **Running the Combined Pipeline**
 The main script for real-time object detection + depth estimation:
 
@@ -40,6 +53,7 @@ This opens a webcam window showing:
     
 -   Fused output visualized live
 
+           
 # **Changing Models (YOLO & MiDaS)**
 
 The project is built to make model-swapping easy.
